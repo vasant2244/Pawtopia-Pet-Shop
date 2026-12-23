@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-label="Anime dog portrait">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dceefa"/><stop offset="1" stop-color="#fff2dc"/></linearGradient></defs>
+  <rect width="700" height="700" rx="36" fill="url(#bg)"/>
+  <circle cx="540" cy="150" r="62" fill="#fff" opacity=".7"/>
+  <path d="M170 310Q350 92 530 310L500 570Q350 660 200 570Z" fill="#c98b63" stroke="#355c7d" stroke-width="18"/>
+  <path d="M205 318Q100 180 150 105Q245 108 275 250ZM495 318Q600 180 550 105Q455 108 425 250Z" fill="#8c5e49" stroke="#355c7d" stroke-width="18"/>
+  <path d="M270 290Q350 230 430 290" fill="none" stroke="#355c7d" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="280" cy="370" rx="42" ry="52" fill="#fff"/>
+  <ellipse cx="420" cy="370" rx="42" ry="52" fill="#fff"/>
+  <circle cx="280" cy="378" r="22" fill="#355c7d"/><circle cx="420" cy="378" r="22" fill="#355c7d"/>
+  <circle cx="270" cy="368" r="7" fill="#fff"/><circle cx="410" cy="368" r="7" fill="#fff"/>
+  <path d="M325 450Q350 425 375 450L350 482Z" fill="#263748"/>
+  <path d="M350 482Q315 535 270 500M350 482Q385 535 430 500" fill="none" stroke="#355c7d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M330 505Q350 545 370 505Q350 570 330 505Z" fill="#d27e5f"/>
+  <g fill="#fff" opacity=".9"><path d="M105 130l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z"/><path d="M590 260l6 16 16 6-16 6-6 16-6-16-16-6 16-6Z"/></g>
+</svg>

@@ -40,6 +40,13 @@ const adoptions = [
   { name: 'Peanut', detail: '1 year · Indian parrot', place: 'Jubilee Hills, Hyderabad', image: 'https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=600&q=85' },
 ]
 
+const animePets = [
+  { name: 'Mochi', type: 'Anime dog', image: '/anime-dog.svg', color: '#dceefa' },
+  { name: 'Suki', type: 'Anime cat', image: '/anime-cat.svg', color: '#f7dfe6' },
+  { name: 'Coco', type: 'Anime rabbit', image: '/anime-rabbit.svg', color: '#edf3d8' },
+  { name: 'Rio', type: 'Anime parrot', image: '/anime-bird.svg', color: '#dff2e6' },
+]
+
 const testimonials = [
   { name: 'Ananya Mehta', pet: 'Pet parent to Bruno', quote: 'Pawtopia made shopping for Bruno so easy. The food arrived quickly and he absolutely loves his new toy!', photo: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80' },
   { name: 'Rohan Kapoor', pet: 'Pet parent to Chai', quote: 'Finally a place with thoughtful products and a team that really understands what pets need.', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80' },
@@ -324,6 +331,31 @@ function App() {
           <div className="offer-copy"><span className="offer-label"><Sparkles size={14} /> A little treat for your bestie</span><h2>UP TO <strong>50% OFF</strong></h2><p>On premium pet products. Because they deserve the good stuff.</p><div className="countdown-label"><Clock3 size={15} /> Ends in</div><div className="countdown"><span>{time.slice(0, 2)}<small>HRS</small></span><i>:</i><span>{time.slice(3, 5)}<small>MIN</small></span><i>:</i><span>{time.slice(6, 8)}<small>SEC</small></span></div><button type="button" className="offer-button" onClick={() => showCategory('All')}>Shop the deal <ArrowRight size={16} /></button></div>
           <div className="offer-photo"><img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=850&q=90" alt="Happy dog ready to play" /><span className="offer-sticker">GOOD<br />DOG<br /><b>ENERGY</b></span></div>
           <div className="offer-doodle">✳</div>
+        </section>
+
+        <section className="anime-gallery" aria-labelledby="anime-gallery-title">
+          <div className="section-title">
+            <div><span className="section-kicker">A PAWTOPIA EXCLUSIVE</span><h2 id="anime-gallery-title">Anime friends <em>with big hearts.</em></h2></div>
+            <span className="anime-gallery-label"><Sparkles size={14} /> New portraits</span>
+          </div>
+          <div className="anime-gallery-grid">
+            {animePets.map((pet, index) => (
+              <motion.article
+                className="anime-card"
+                key={pet.name}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: .2 }}
+                transition={{ duration: .4, delay: index * .08 }}
+              >
+                <button type="button" className="anime-card-image" onClick={() => announce(`${pet.name} is part of the Pawtopia anime pack!`)} aria-label={`View ${pet.name}`}>
+                  <img src={pet.image} alt={`Cute anime illustration of ${pet.name}, an ${pet.type}`} loading="lazy" />
+                  <span className="anime-card-glow" style={{ background: pet.color }} />
+                </button>
+                <div className="anime-card-copy"><span>{pet.type}</span><h3>{pet.name}</h3><Heart size={16} /></div>
+              </motion.article>
+            ))}
+          </div>
         </section>
 
         <section className="section products-section" id="products">

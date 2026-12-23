@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-label="Anime parrot portrait">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dff2e6"/><stop offset="1" stop-color="#f3e6d7"/></linearGradient></defs>
+  <rect width="700" height="700" rx="36" fill="url(#bg)"/>
+  <ellipse cx="350" cy="385" rx="210" ry="230" fill="#7eb69a" stroke="#355c7d" stroke-width="18"/>
+  <path d="M250 205Q350 95 450 205Q415 280 350 300Q285 280 250 205Z" fill="#edc95c" stroke="#355c7d" stroke-width="18"/>
+  <ellipse cx="285" cy="370" rx="50" ry="62" fill="#fff"/><ellipse cx="415" cy="370" rx="50" ry="62" fill="#fff"/>
+  <circle cx="285" cy="378" r="24" fill="#355c7d"/><circle cx="415" cy="378" r="24" fill="#355c7d"/>
+  <circle cx="276" cy="368" r="8" fill="#fff"/><circle cx="406" cy="368" r="8" fill="#fff"/>
+  <path d="M290 450Q350 410 410 450Q350 550 290 450Z" fill="#d27e5f" stroke="#355c7d" stroke-width="14"/>
+  <path d="M180 420Q90 470 185 555Q235 535 255 470ZM520 420Q610 470 515 555Q465 535 445 470Z" fill="#5d9c80" stroke="#355c7d" stroke-width="18"/>
+  <path d="M300 590l-40 55M400 590l40 55" stroke="#355c7d" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#fff" opacity=".9"><path d="M110 120l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z"/><circle cx="575" cy="230" r="14"/></g>
+</svg>

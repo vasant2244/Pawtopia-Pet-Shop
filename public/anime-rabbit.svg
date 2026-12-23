@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-label="Anime rabbit portrait">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf3d8"/><stop offset="1" stop-color="#f8e3d0"/></linearGradient></defs>
+  <rect width="700" height="700" rx="36" fill="url(#bg)"/>
+  <ellipse cx="350" cy="390" rx="210" ry="210" fill="#f7f3e8" stroke="#355c7d" stroke-width="18"/>
+  <ellipse cx="235" cy="185" rx="70" ry="155" fill="#f7f3e8" stroke="#355c7d" stroke-width="18" transform="rotate(-12 235 185)"/>
+  <ellipse cx="465" cy="185" rx="70" ry="155" fill="#f7f3e8" stroke="#355c7d" stroke-width="18" transform="rotate(12 465 185)"/>
+  <ellipse cx="235" cy="185" rx="30" ry="110" fill="#edbdba" transform="rotate(-12 235 185)"/>
+  <ellipse cx="465" cy="185" rx="30" ry="110" fill="#edbdba" transform="rotate(12 465 185)"/>
+  <ellipse cx="280" cy="390" rx="38" ry="48" fill="#fff"/><ellipse cx="420" cy="390" rx="38" ry="48" fill="#fff"/>
+  <circle cx="280" cy="398" r="20" fill="#355c7d"/><circle cx="420" cy="398" r="20" fill="#355c7d"/>
+  <circle cx="272" cy="388" r="7" fill="#fff"/><circle cx="412" cy="388" r="7" fill="#fff"/>
+  <path d="M320 465Q350 445 380 465L350 490Z" fill="#d69aa3"/>
+  <path d="M350 490Q315 535 278 510M350 490Q385 535 422 510" fill="none" stroke="#355c7d" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="205" cy="475" r="28" fill="#edbdba" opacity=".7"/><circle cx="495" cy="475" r="28" fill="#edbdba" opacity=".7"/>
+  <g fill="#fff" opacity=".9"><path d="M105 120l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z"/><circle cx="570" cy="280" r="13"/></g>
+</svg>

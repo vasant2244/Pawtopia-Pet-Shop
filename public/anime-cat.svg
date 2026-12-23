@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-label="Anime cat portrait">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7dfe6"/><stop offset="1" stop-color="#d8edf4"/></linearGradient></defs>
+  <rect width="700" height="700" rx="36" fill="url(#bg)"/>
+  <circle cx="130" cy="150" r="70" fill="#fff" opacity=".65"/>
+  <path d="M175 310L205 135L320 250Q350 225 380 250L495 135L525 310Q585 500 350 590Q115 500 175 310Z" fill="#f3f0df" stroke="#355c7d" stroke-width="18"/>
+  <path d="M205 135L320 250L180 230ZM495 135L380 250L520 230Z" fill="#e3aeb9" stroke="#355c7d" stroke-width="18"/>
+  <ellipse cx="275" cy="360" rx="48" ry="58" fill="#fff"/>
+  <ellipse cx="425" cy="360" rx="48" ry="58" fill="#fff"/>
+  <ellipse cx="275" cy="365" rx="24" ry="38" fill="#6b89a3"/><ellipse cx="425" cy="365" rx="24" ry="38" fill="#6b89a3"/>
+  <circle cx="275" cy="355" r="8" fill="#fff"/><circle cx="425" cy="355" r="8" fill="#fff"/>
+  <path d="M320 445Q350 420 380 445L350 478Z" fill="#d27e89"/>
+  <path d="M350 478Q315 520 270 490M350 478Q385 520 430 490" fill="none" stroke="#355c7d" stroke-width="12" stroke-linecap="round"/>
+  <g stroke="#355c7d" stroke-width="8" stroke-linecap="round"><path d="M235 470l-145-25M235 490l-150 20M465 470l145-25M465 490l150 20"/></g>
+  <g fill="#fff" opacity=".9"><path d="M560 105l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z"/><circle cx="115" cy="260" r="12"/></g>
+</svg>
